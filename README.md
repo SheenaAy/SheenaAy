@@ -1,5 +1,3 @@
-# SheenAy
-
 <div align="center">
   <img src="https://vercel.app" width="100%" />
 </div>
@@ -17,7 +15,7 @@
 
 ### 🧑‍💻 About Me
 - 🎯 **Currently focusing on:** Machine Learning, Computer Vision, Remote Sensing, and Fine-Tuning LLMs.
-- 🏔️ **Beyond the terminal:** Powered by coffee and mountain trails in **Türkiye**.
+- 🏔️ **Beyond the terminal:** Powered by coffee and mountain trails. Currently in **Türkiye**.
 - 🌐 **Explore my work:** Check out my portfolio at [shaheenarif.framer.website](https://framer.website).
 
 ---
@@ -53,4 +51,6 @@
 <div align="center">
   <img height="175" src="https://vercel.app" alt="SheenaAy's GitHub Stats" />
   <img height="175" src="https://vercel.app" alt="Top Languages" />
+  <br />
+  <img height="175" src="https://demolab.com" alt="SheenaAy's GitHub Streak" />
 </div>
