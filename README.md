@@ -3,10 +3,10 @@
 </div>
 
 <div align="center">
-  <a href="https://framer.website" target="_blank">
+  <a href="https://shaheenarif.framer.website/" target="_blank">
     <img src="https://shields.io" alt="Portfolio" />
   </a>
-  <a href="https://linktr.ee" target="_blank">
+  <a href="https://linktr.ee/shaheenarif1" target="_blank">
     <img src="https://shields.io" alt="Linktree" />
   </a>
 </div>
@@ -14,9 +14,10 @@
 <br />
 
 ### 🧑‍💻 About Me
-- 🎯 **Currently focusing on:** Machine Learning, Computer Vision, Remote Sensing, and Fine-Tuning LLMs.
+- 🎯 **Currently focusing on:** Geo-AI, Geospatial Remote Sensing, IoT Telematics, and Fine-Tuning LLMs.
+- 🧭 **Background:** Senior Product Manager translating complex spatial & AI signals into actionable products.
 - 🏔️ **Beyond the terminal:** Powered by coffee and mountain trails. Currently in **Türkiye**.
-- 🌐 **Explore my work:** Check out my portfolio at [shaheenarif.framer.website](https://framer.website).
+- 🌐 **Explore my work:** Check out my portfolio at [shaheenarif.framer.website](https://shaheenarif.framer.website/).
 
 ---
 
