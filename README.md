@@ -50,8 +50,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SheenaAy&show_icons=true&bg_color=0d1f17&title_color=52b788&icon_color=74c69d&text_color=d8f3dc&border_color=2d6a4f" alt="SheenaAy's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SheenaAy&layout=compact&bg_color=0d1f17&title_color=52b788&text_color=d8f3dc&border_color=2d6a4f" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=SheenaAy&show_icons=true&bg_color=0d1f17&title_color=52b788&icon_color=74c69d&text_color=d8f3dc&border_color=2d6a4f" alt="SheenaAy's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SheenaAy&layout=compact&bg_color=0d1f17&title_color=52b788&text_color=d8f3dc&border_color=2d6a4f" alt="Top Languages" />
   <br />
   <img height="175" src="https://streak-stats.demolab.com/?user=SheenaAy&background=0d1f17&ring=52b788&fire=74c69d&currStreakLabel=52b788&sideLabels=d8f3dc&currStreakNum=d8f3dc&sideNums=d8f3dc&dates=74c69d&border=2d6a4f" alt="SheenaAy's GitHub Streak" />
 </div>
