@@ -15,7 +15,7 @@
 
 ### 🧑‍💻 About Me
 - 🎯 **Currently focusing on:** Geo-AI, Geospatial Remote Sensing, IoT Telematics, and Fine-Tuning LLMs.
-- 🧭 **Background:** Senior Product Manager translating complex spatial & AI signals into actionable products.
+- 🧭 **Background:** Translating complex spatial & AI signals into actionable products.
 - 🏔️ **Beyond the terminal:** Powered by coffee and mountain trails. Currently in **Türkiye**.
 - 🌐 **Explore my work:** Check out my portfolio at [shaheenarif.framer.website](https://shaheenarif.framer.website/).
 
