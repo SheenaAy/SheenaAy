@@ -3,10 +3,10 @@
 </div>
 
 <div align="center">
-  <a href="https://shaheenarif.framer.website/" target="_blank">
+  <a href="https://framer.website/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1b4332?style=for-the-badge&logo=framer&logoColor=d8f3dc" alt="Portfolio" />
   </a>
-  <a href="https://linktr.ee/shaheenarif1" target="_blank">
+  <a href="https://linktr.ee/" target="_blank">
     <img src="https://img.shields.io/badge/Linktree-2d6a4f?style=for-the-badge&logo=linktree&logoColor=d8f3dc" alt="Linktree" />
   </a>
 </div>
@@ -17,7 +17,7 @@
 - 🎯 **Currently focusing on:** Geo-AI, Geospatial Remote Sensing, IoT Telematics, and Fine-Tuning LLMs.
 - 🧭 **Background:** Translating complex spatial & AI signals into actionable products.
 - 🏔️ **Beyond the terminal:** Powered by coffee and mountain trails. Currently in **Türkiye**.
-- 🌐 **Explore my work:** Check out my portfolio at [shaheenarif.framer.website](https://shaheenarif.framer.website/).
+- 🌐 **Explore my work:** Check out my portfolio at [framer.website](https://framer.website/).
 
 ---
 
